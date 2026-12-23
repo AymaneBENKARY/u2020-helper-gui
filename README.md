@@ -1,4 +1,4 @@
-# Huawei U2020 Radio Operations Tool
+# Huawei U2020 Radio Helper Tool
 
 A Python desktop utility (Qt) designed to automate repetitive radio site operations on **Huawei U2020**: inventory lookups, scenario-based validation script generation, and bulk replacement in Excel exports.
 
