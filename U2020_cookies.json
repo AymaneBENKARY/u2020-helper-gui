@@ -1,0 +1,15 @@
+[
+  {
+    "name": "SESSIONID",
+    "value": "...",
+    "domain": "U2020_domain",
+    "path": "...",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "...": "..."
+  }
+]
